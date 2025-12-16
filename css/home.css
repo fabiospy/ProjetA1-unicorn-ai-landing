@@ -1,0 +1,140 @@
+@media screen and (width > 320px) {
+	nav {
+		display: none;
+	}
+
+	header,
+	.hero {
+		background-color: #9260e8;
+		display: flex;
+		justify-content: space-between;
+	}
+
+	.hero {
+		flex-direction: column;
+		color: white;
+		gap: 30px;
+	}
+
+	.para-hero {
+		color: white;
+		font-weight: 400;
+		font-size: 16px;
+		font-family: "Poppins";
+	}
+
+	.licorne {
+		display: none;
+	}
+
+	.haut-hero,
+	header {
+		padding: 12px;
+	}
+
+	.haut-hero {
+		display: flex;
+		gap: 10px;
+		flex-direction: column;
+		width: 80%;
+	}
+	.waves {
+		background: center/cover url(../assets/vague1.svg);
+		height: 110px;
+	}
+  .aventage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+	main {
+		display: grid;
+		grid-template-areas:
+			"a"
+			"b"
+			"c";
+    width: 90%;
+	}
+	article {
+		display: grid;
+		gap: 10px;
+   padding-bottom: 40px;
+	}
+
+	#article1 {
+		grid-area: a;
+	}
+
+	#article2 {
+		grid-area: b;
+	}
+
+	#article3 {
+		grid-area: c;
+	}
+	#article-vide {
+		grid-area: v;
+	}
+  .tout {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+  }
+}
+
+@media screen and (width > 768px) {
+	nav {
+		display: flex;
+		gap: 40px;
+	}
+	.menu {
+		display: none;
+	}
+
+	.licorne {
+		display: block;
+		position: absolute;
+		right: 10px;
+	}
+
+	.hero {
+		position: relative;
+	}
+
+	.haut-hero {
+		width: 50%;
+	}
+	.waves {
+		background: center/cover url(../assets/vague2.svg);
+		height: 110px;
+	}
+	main {
+		width: 75%;
+		grid-template-areas:
+			"a b"
+			"c v";
+	}
+}
+
+@media screen and (width > 1023px) {
+	.haut-hero {
+		width: 40%;
+		padding: 40px;
+	}
+	header {
+		padding: 40px;
+	}
+
+	.licorne {
+		right: 85px;
+		bottom: -30px;
+	}
+	.waves {
+		background: center/cover url(../assets/vague3.svg);
+		height: 150px;
+	}
+
+  main {
+   grid-template-areas: "";
+  }
+}
